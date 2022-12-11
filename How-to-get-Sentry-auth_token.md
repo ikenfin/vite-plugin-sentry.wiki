@@ -6,7 +6,7 @@ Click on your user name at the top left corner to open popup menu, then choose "
 
 Then click on "Create new token" button. Next step is selecting the "scopes".
 
-Unselect all selected scopes and pick only **"project:releases"** option. If you want to use Sentry Git integration to send commits, also check **"org:read"** scope
+Unselect all selected scopes and pick only **"project:releases"** option. If you want to use Sentry Git integration (`setCommits` plugin option) to send commits, also check **"org:read"** scope
  
 ![Example of created API tokens](https://user-images.githubusercontent.com/1705564/206920679-5f1676b3-c255-4012-bd1e-d1f433b211ea.png)
 
