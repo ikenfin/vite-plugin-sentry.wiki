@@ -10,4 +10,4 @@ Unselect all selected scopes and pick only **"project:releases"** option. If you
  
 ![Example of created API tokens](https://user-images.githubusercontent.com/1705564/206920679-5f1676b3-c255-4012-bd1e-d1f433b211ea.png)
 
-Copy provided token and use it to configure plugin
+Copy provided token and use it to [configure sentry](https://github.com/ikenfin/vite-plugin-sentry/wiki/Different-ways-to-setup-Sentry)
