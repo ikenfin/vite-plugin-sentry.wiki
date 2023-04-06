@@ -1,4 +1,4 @@
-Version 1.2.0 present some breaking changes.
+Version 1.2.0 present some breaking changes (see discussion here - https://github.com/ikenfin/vite-plugin-sentry/issues/1).
 
 Earlier when sentry was throwing errors, they are just was printed as warnings, so the build process was always ok, even if sourcemaps was not uploaded to sentry.
 
